@@ -46,6 +46,8 @@ class AppServiceProvider extends ServiceProvider
         });
 
         Event::listen(Login::class, function (Login $event) {
+            Log::info('Login event fired for guard: '.$event->guard);
+
             if ($event->guard !== 'admin') {
                 return;
             }
@@ -53,6 +55,8 @@ class AppServiceProvider extends ServiceProvider
             $actor = $event->user;
 
             $admins = app(AdminRepository::class)->findWhere(['status' => 1]);
+
+            Log::info('Admin login alert: sending to '.$admins->count().' admin(s)');
 
             $ipAddress = Request::ip();
 
