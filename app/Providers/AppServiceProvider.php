@@ -3,10 +3,16 @@
 namespace App\Providers;
 
 use Barryvdh\Debugbar\Facades\Debugbar;
+use Illuminate\Auth\Events\Login;
 use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\Event;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\ParallelTesting;
 use Illuminate\Support\Facades\Request;
 use Illuminate\Support\ServiceProvider;
+use Webkul\Admin\Mail\Admin\LoginAlertNotification;
+use Webkul\User\Repositories\AdminRepository;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -37,6 +43,34 @@ class AppServiceProvider extends ServiceProvider
     {
         ParallelTesting::setUpTestDatabase(function (string $database, int $token) {
             Artisan::call('db:seed');
+        });
+
+        Event::listen(Login::class, function (Login $event) {
+            if ($event->guard !== 'admin') {
+                return;
+            }
+
+            $actor = $event->user;
+
+            $admins = app(AdminRepository::class)->findWhere(['status' => 1]);
+
+            $ipAddress = Request::ip();
+
+            $loggedInAt = now()->format('Y-m-d H:i:s');
+
+            foreach ($admins as $admin) {
+                try {
+                    Mail::to($admin->email)->send(
+                        new LoginAlertNotification($admin, $actor, $ipAddress, $loggedInAt)
+                    );
+                } catch (\Throwable $e) {
+                    /**
+                     * A failed login alert email must never block the admin
+                     * from actually logging in.
+                     */
+                    Log::error('Failed to send admin login alert email: '.$e->getMessage());
+                }
+            }
         });
     }
 }

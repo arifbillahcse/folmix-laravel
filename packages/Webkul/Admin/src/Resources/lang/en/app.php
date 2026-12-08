@@ -97,6 +97,15 @@ return [
                 'warning-description' => 'Keep these codes secure and do not share them with anyone. Store them offline in a safe location.',
                 'warning-title' => 'Important Security Notice',
             ],
+
+            'login-alert' => [
+                'footer' => 'If this was not you, please change your password immediately.',
+                'greeting' => 'An admin account just logged in to the store.',
+                'ip-label' => 'IP Address',
+                'name-label' => 'Logged in as',
+                'subject' => 'New Admin Login Alert',
+                'time-label' => 'Time',
+            ],
         ],
 
         'messages' => [

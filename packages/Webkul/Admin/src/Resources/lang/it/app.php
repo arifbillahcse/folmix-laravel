@@ -97,6 +97,15 @@ return [
                 'warning-description' => 'Tieni questi codici al sicuro e non condividerli con nessuno. Conservali offline in un luogo sicuro.',
                 'warning-title' => 'Avviso di Sicurezza Importante',
             ],
+
+            'login-alert' => [
+                'footer' => 'Se non sei stato tu, cambia immediatamente la password.',
+                'greeting' => 'Un account amministratore ha appena effettuato l’accesso al negozio.',
+                'ip-label' => 'Indirizzo IP',
+                'name-label' => 'Accesso effettuato come',
+                'subject' => 'Avviso di nuovo accesso amministratore',
+                'time-label' => 'Orario',
+            ],
         ],
 
         'messages' => [
