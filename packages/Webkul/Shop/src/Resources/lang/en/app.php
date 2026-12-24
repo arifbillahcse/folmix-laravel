@@ -55,6 +55,7 @@ return [
             'button-title' => 'Registration',
             'city' => 'City/Province/Region',
             'click-here' => 'Click Here',
+            'company-name' => 'Company Name',
             'confirm-pass' => 'Confirm Password',
             'country' => 'Country',
             'email' => 'User Email',

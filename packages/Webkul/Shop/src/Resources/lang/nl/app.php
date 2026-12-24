@@ -55,6 +55,7 @@ return [
             'button-title' => 'Registratie',
             'city' => 'Stad/Provincie/Regio',
             'click-here' => 'Klik Hier',
+            'company-name' => 'Bedrijfsnaam',
             'confirm-pass' => 'Bevestig Wachtwoord',
             'country' => 'Land',
             'email' => 'E-mail van gebruiker',

@@ -55,6 +55,7 @@ return [
             'button-title' => 'הרשמה',
             'city' => 'עיר/מחוז/אזור',
             'click-here' => 'לחץ כאן',
+            'company-name' => 'שם החברה',
             'confirm-pass' => 'אימות סיסמה',
             'country' => 'מדינה',
             'email' => 'דוא"ל המשתמש',

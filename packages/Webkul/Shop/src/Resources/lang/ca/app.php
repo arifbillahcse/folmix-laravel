@@ -55,6 +55,7 @@ return [
             'button-title' => 'Registre',
             'city' => 'Ciutat/Província/Regió',
             'click-here' => 'Clica aquí',
+            'company-name' => 'Nom de l\'empresa',
             'confirm-pass' => 'Confirmar contrasenya',
             'country' => 'País',
             'email' => 'Correu electrònic de l\'usuari',

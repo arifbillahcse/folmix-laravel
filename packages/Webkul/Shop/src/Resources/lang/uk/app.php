@@ -55,6 +55,7 @@ return [
             'button-title' => 'Реєстрація',
             'city' => 'Місто/Область/Регіон',
             'click-here' => 'Натисніть тут',
+            'company-name' => 'Назва компанії',
             'confirm-pass' => 'Підтвердіть пароль',
             'country' => 'Країна',
             'email' => 'Email користувача',

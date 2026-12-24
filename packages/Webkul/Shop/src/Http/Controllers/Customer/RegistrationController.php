@@ -53,6 +53,7 @@ class RegistrationController extends Controller
         $data = array_merge($registrationRequest->only([
             'first_name',
             'last_name',
+            'company_name',
             'vat_number',
             'address',
             'postcode',

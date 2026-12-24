@@ -55,6 +55,7 @@ return [
             'button-title' => '登録',
             'city' => '市区町村/都道府県/地域',
             'click-here' => 'ここをクリック',
+            'company-name' => '会社名',
             'confirm-pass' => 'パスワードの確認',
             'country' => '国',
             'email' => 'ユーザーメール',

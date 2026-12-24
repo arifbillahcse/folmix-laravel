@@ -55,6 +55,7 @@ return [
             'button-title' => 'ثبت‌نام',
             'city' => 'شهر/استان/منطقه',
             'click-here' => 'اینجا کلیک کنید',
+            'company-name' => 'نام شرکت',
             'confirm-pass' => 'تأیید رمز عبور',
             'country' => 'کشور',
             'email' => 'ایمیل کاربر',

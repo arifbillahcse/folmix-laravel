@@ -104,6 +104,29 @@
 
                     {!! view_render_event('bagisto.shop.customers.signup_form.last_name.after') !!}
 
+                    <!-- Company Name -->
+                    <x-shop::form.control-group>
+                        <x-shop::form.control-group.label class="required">
+                            @lang('shop::app.customers.signup-form.company-name')
+                        </x-shop::form.control-group.label>
+
+                        <x-shop::form.control-group.control
+                            type="text"
+                            class="px-6 py-4 max-md:py-3 max-sm:py-2"
+                            name="company_name"
+                            rules="required"
+                            :value="old('company_name')"
+                            :label="trans('shop::app.customers.signup-form.company-name')"
+                            :placeholder="trans('shop::app.customers.signup-form.company-name')"
+                            :aria-label="trans('shop::app.customers.signup-form.company-name')"
+                            aria-required="true"
+                        />
+
+                        <x-shop::form.control-group.error control-name="company_name" />
+                    </x-shop::form.control-group>
+
+                    {!! view_render_event('bagisto.shop.customers.signup_form.company_name.after') !!}
+
                     <!-- VAT -->
                     <x-shop::form.control-group>
                         <x-shop::form.control-group.label class="required">

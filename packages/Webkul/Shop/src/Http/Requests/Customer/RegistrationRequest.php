@@ -27,6 +27,7 @@ class RegistrationRequest extends FormRequest
         $rules = [
             'first_name' => 'string|required',
             'last_name' => 'string|required',
+            'company_name' => 'string|required',
             'vat_number' => 'string|required',
             'address' => 'string|required',
             'postcode' => 'string|required',

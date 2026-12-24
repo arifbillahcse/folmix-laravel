@@ -55,6 +55,7 @@ return [
             'button-title' => '注册',
             'city' => '城市/省份/地区',
             'click-here' => '点击这里',
+            'company-name' => '公司名称',
             'confirm-pass' => '确认密码',
             'country' => '国家',
             'email' => '用户邮箱',

@@ -55,6 +55,7 @@ return [
             'button-title' => 'Inscription',
             'city' => 'Ville/Province/Région',
             'click-here' => 'Cliquez ici',
+            'company-name' => 'Nom de l\'entreprise',
             'confirm-pass' => 'Confirmer le mot de passe',
             'country' => 'Pays',
             'email' => 'E-mail de l\'utilisateur',

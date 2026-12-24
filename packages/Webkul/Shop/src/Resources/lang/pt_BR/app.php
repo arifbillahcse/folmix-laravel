@@ -55,6 +55,7 @@ return [
             'button-title' => 'Cadastro',
             'city' => 'Cidade/Província/Região',
             'click-here' => 'Clique Aqui',
+            'company-name' => 'Nome da Empresa',
             'confirm-pass' => 'Confirmar Senha',
             'country' => 'País',
             'email' => 'E-mail do usuário',

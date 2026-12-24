@@ -51,6 +51,7 @@ class Customer extends Authenticatable implements CustomerContract
     protected $fillable = [
         'first_name',
         'last_name',
+        'company_name',
         'username',
         'gender',
         'date_of_birth',

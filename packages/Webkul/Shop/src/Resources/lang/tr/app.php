@@ -55,6 +55,7 @@ return [
             'button-title' => 'Kayıt',
             'city' => 'Şehir/İl/Bölge',
             'click-here' => 'Buraya Tıklayın',
+            'company-name' => 'Şirket Adı',
             'confirm-pass' => 'Şifreyi Onayla',
             'country' => 'Ülke',
             'email' => 'Kullanıcı E-postası',

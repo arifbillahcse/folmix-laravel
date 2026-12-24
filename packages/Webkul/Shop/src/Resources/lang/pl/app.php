@@ -55,6 +55,7 @@ return [
             'button-title' => 'Rejestracja',
             'city' => 'Miasto/Województwo/Region',
             'click-here' => 'Kliknij tutaj',
+            'company-name' => 'Nazwa firmy',
             'confirm-pass' => 'Potwierdź hasło',
             'country' => 'Kraj',
             'email' => 'E-mail użytkownika',

@@ -55,6 +55,7 @@ return [
             'button-title' => 'Înregistrare',
             'city' => 'Oraș/Provincie/Regiune',
             'click-here' => 'Click aici',
+            'company-name' => 'Numele companiei',
             'confirm-pass' => 'Confirmă parola',
             'country' => 'Țară',
             'email' => 'E-mail utilizator',

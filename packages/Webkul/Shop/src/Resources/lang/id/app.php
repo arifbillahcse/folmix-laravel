@@ -55,6 +55,7 @@ return [
             'button-title' => 'Pendaftaran',
             'city' => 'Kota/Provinsi/Wilayah',
             'click-here' => 'Klik di sini',
+            'company-name' => 'Nama Perusahaan',
             'confirm-pass' => 'Konfirmasi Kata Sandi',
             'country' => 'Negara',
             'email' => 'Email Pengguna',
